@@ -1,2 +1,2 @@
-# bitcoin-33.0
+# Bitcoin-33.0
 QUANTUM RESISITANT B CORE!
